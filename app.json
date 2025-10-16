@@ -1,15 +1,15 @@
 {
   "expo": {
-    "name": "textiepro",
-    "slug": "textiepro",
+    "name": "textie-pro-md",
+    "slug": "textie-pro-md",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/splash.jpg",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash.jpg",
-      "resizeMode": "cover",
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
@@ -17,17 +17,33 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/splash.jpg",
+        "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "softwareKeyboardLayoutMode": "pan",
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.innocent1105.textiepromd"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
-      "expo-secure-store"
-    ]
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "expo-font"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "28b4bf5b-211b-412d-9083-e5f4569e7506"
+      }
+    }
   }
 }
